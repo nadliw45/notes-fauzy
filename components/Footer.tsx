@@ -34,27 +34,28 @@ export function FooterImpl() {
             style={{
               display: 'inline-flex',
               alignItems: 'center',
-              gap: 8,
-              padding: '8px 18px',
+              gap: 7,
+              padding: '7px 16px',
+              lineHeight: 1,
               border: '1px solid rgba(255,206,107,.45)',
               borderRadius: 999,
               color: 'rgba(255,248,235,.92)',
-              fontSize: 13.5,
+              fontSize: 13,
               background: 'rgba(43,26,12,.88)',
               textDecoration: 'none'
             }}
           >
             <span
               style={{
-                width: 8,
-                height: 8,
+                width: 7,
+                height: 7,
                 borderRadius: '50%',
                 background: '#ffce6b',
                 flex: 'none'
               }}
             />
             Bagian dari&nbsp;
-            <strong style={{ color: '#ffce6b', fontWeight: 700 }}>
+            <strong style={{ color: '#ffce6b', fontWeight: 700, fontSize: 13, lineHeight: 1 }}>
               Fauzy Network
             </strong>
           </a>
