@@ -26,40 +26,6 @@ export function FooterImpl() {
     <footer className={styles.footer}>
       <div className={styles.copyright}>
         Copyright {currentYear} {config.author}
-        <div style={{ textAlign: 'center', margin: '14px 0 6px' }}>
-          <a
-            href='https://fauzy.eu.org'
-            target='_blank'
-            rel='noopener noreferrer'
-            style={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: 7,
-              padding: '7px 16px',
-              lineHeight: 1,
-              border: '1px solid rgba(255,206,107,.45)',
-              borderRadius: 999,
-              color: 'rgba(255,248,235,.92)',
-              fontSize: 13,
-              background: 'rgba(43,26,12,.88)',
-              textDecoration: 'none'
-            }}
-          >
-            <span
-              style={{
-                width: 7,
-                height: 7,
-                borderRadius: '50%',
-                background: '#ffce6b',
-                flex: 'none'
-              }}
-            />
-            Bagian dari&nbsp;
-            <strong style={{ color: '#ffce6b', fontWeight: 700, fontSize: 13, lineHeight: 1 }}>
-              Fauzy Network
-            </strong>
-          </a>
-        </div>
       </div>
 
       <div className={styles.settings}>
